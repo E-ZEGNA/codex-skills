@@ -1,0 +1,7 @@
+interface:
+  display_name: "Restore Codex History"
+  short_description: "Repair missing Codex sidebar history after auth changes."
+  default_prompt: "Use $codex-history-reconcile to restore Codex history that disappeared after switching API key or login mode."
+
+policy:
+  allow_implicit_invocation: true
